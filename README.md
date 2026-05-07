@@ -64,3 +64,26 @@ Resolved a critical **routing loop (TTL expired in transit)** issue by migrating
 
 ---
 *This project was completed as part of a network security and virtualization lab assignment.*
+
+---
+
+## ⚙️ Phase 10: Web GUI Configuration & Troubleshooting
+**Date:** May 6, 2026
+
+### 🛠️ Initial Setup & Validation
+Successfully established HTTPS connections to both firewall interfaces:
+*   **OPNsense1**: `https://192.168.10.1`
+*   **OPNsense2**: `https://192.168.20.1`
+
+### 🔧 Core System Configuration (OPNsense1)
+The initial setup wizard was completed with the following parameters to ensure a standardized and predictable lab environment:
+*   **Hostname**: `opnsense1`
+*   **Domain**: `internal`
+*   **DNS Server**: `8.8.8.8` (External)
+*   **Timezone**: `America/Vancouver`
+*   **DNS Override**: Disabled (to maintain manual control over DNS resolution).
+
+### ✅ Results
+*   Standardized firewall identification.
+*   Predictable DNS resolution behavior.
+*   Improved management consistency across the dual-NAT environment.
